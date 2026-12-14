@@ -44,12 +44,12 @@ Results: `target/surefire-reports/index.html`. Failure screenshots: `target/scre
 - **Explicit waits only**, implicit wait set to zero.
 - **ThreadLocal driver** so `parallel="methods"` is safe.
 
-Adding Allure reporting and GitHub Actions is covered in video 7. Ready-made Selenium starter framework: https://swtestprecision.gumroad.com
+Adding Allure reporting and GitHub Actions is covered in video 7. Ready-made Selenium starter framework: https://softwaretestprecision.com/templates
 
 ---
 
 ## Software Test Precision
 - 📺 YouTube: https://www.youtube.com/@softwaretestprecision
-- 🧰 Templates & starter frameworks: https://swtestprecision.gumroad.com
+- 🧰 Templates & starter frameworks: https://softwaretestprecision.com/templates
 
 License: MIT (see `LICENSE`).
